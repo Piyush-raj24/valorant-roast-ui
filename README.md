@@ -19,6 +19,16 @@
 
 ---
 
+## Application Preview
+
+<p align="center">
+  <img src="docs/images/match-roast-preview.webp" alt="Match Roast interface showing player lookup and an example performance debrief card" width="900">
+</p>
+
+*AI-edited presentation preview of the application with example match data; minor visual details may differ from the live UI.*
+
+---
+
 ## Features
 
 1. **High-Res Agent Portraits & Avatars**: Dynamically renders full-body transparent agent portraits, circular profile avatars, and tactical role badges (Duelist, Controller, Initiator, Sentinel) powered by public Valorant API assets.
